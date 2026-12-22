@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "Workato MCP": {
+      "command": "node",
+      "args": ["${workspaceFolder}/dist/index.js"],
+      "env": {
+        "WORKATO_API_BASE_URL": "https://www.workato.com/api"
+      }
+    }
+  }
+}
